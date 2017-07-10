@@ -1,7 +1,4 @@
-## Project 1: HTML and the Instructable
+### **Introductory Assignments**
 
-[HW-01](http://media-ed-online.com)
-
-[HW-02](http://media-ed-online.com)
-
-[HW-03](http://media-ed-online.com)
+[Intro-01](http://media-ed-online.com)  
+[Intro-02](http://media-ed-online.com)
