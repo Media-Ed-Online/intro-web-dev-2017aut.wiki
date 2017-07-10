@@ -7,8 +7,8 @@ Links to the course's weekly project requirements:
 
 ## Main Projects  
 *[HW-01](https://github.com/Media-Ed-Online/intro-web-dev/wiki/HW-01)*  
-*[HW-02](http://media-ed-online.com)*  
-*[HW-03](http://media-ed-online.com)*  
+*[HW-02](https://github.com/Media-Ed-Online/intro-web-dev/wiki/HW-02)*  
+*[HW-03](https://github.com/Media-Ed-Online/intro-web-dev/wiki/HW-03)*  
 *[HW-04](http://media-ed-online.com)*  
 *[HW-05](http://media-ed-online.com)*  
 *[HW-06](http://media-ed-online.com)*  
