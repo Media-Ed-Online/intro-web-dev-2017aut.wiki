@@ -1,7 +1,7 @@
-## **Introductory Assignments
+## Introductory Assignments
 
-[Intro-01](http://media-ed-online.com)  
-[Intro-02](http://media-ed-online.com)  
+**[Intro-01](http://media-ed-online.com)**  
+*[Intro-02](http://media-ed-online.com)*  
 
 ## Homework Assignments
 
@@ -14,4 +14,4 @@
 [HW-07](http://media-ed-online.com)  
 [HW-08](http://media-ed-online.com)  
 [HW-09](http://media-ed-online.com)  
-[HW-10](http://media-ed-online.com)  **
+[HW-10](http://media-ed-online.com)  
