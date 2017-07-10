@@ -18,4 +18,4 @@ Links to the course's weekly project requirements:
 *[HW-10](https://github.com/Media-Ed-Online/intro-web-dev/wiki/HW-10)*  
 
 ## Final Project  
-*[Click here](https://github.com/Media-Ed-Online/intro-web-design/wiki/Final-Project)* for your final project guidelines. You will have 3 weeks to complete this project.
+*[Click here](https://github.com/Media-Ed-Online/intro-web-dev/wiki/Final-Project)* for your final project guidelines. You will have 3 weeks to complete this project.
