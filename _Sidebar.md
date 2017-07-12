@@ -1,9 +1,10 @@
 # HOMEWORK ASSIGNMENTS  
 Links to the course's weekly project requirements:
 
-## Introductory  
-*[Intro-01](https://github.com/Media-Ed-Online/intro-web-dev/wiki/GitHub-01)*  
-*[Intro-02](https://github.com/Media-Ed-Online/intro-web-dev/wiki/GitHub-02)* 
+## Introductory
+[Home](https://github.com/Media-Ed-Online/intro-web-dev/wiki)  
+*[GitHub-01](https://github.com/Media-Ed-Online/intro-web-dev/wiki/GitHub-01)*  
+*[GitHub-02](https://github.com/Media-Ed-Online/intro-web-dev/wiki/GitHub-02)* 
 
 ## Main Projects  
 *[HW-01](https://github.com/Media-Ed-Online/intro-web-dev/wiki/HW-01)*  
