@@ -1,3 +1,8 @@
+# Current Project
+![Current Project Image](https://raw.githubusercontent.com/Media-Ed-Online/intro-web-dev/gh-pages/img/project-board-internetting.png)
+
+P1: [Internetting](https://github.com/Media-Ed-Online/intro-web-dev/projects/7)
+
 # HOMEWORK ASSIGNMENTS  
 Links to the course's weekly project requirements:
 
