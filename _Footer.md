@@ -1,1 +1,1 @@
-**BOOKMARKS:** [Course Website](http://media-ed-online.com/courses/intro-web-dev) | [Moodle](https://moodle.umt.edu) | [W3 Schools](https://www.w3schools.com/) | E-mail Instructor: [justine.evans@umontana.edu](mailto:justine.evans@umontana.edu)
+**BOOKMARKS:** [Course Website](https://media-ed-online.github.io/intro-web-dev/) | [Moodle](https://moodle.umt.edu) | [W3 Schools](https://www.w3schools.com/) | E-mail Instructor: [justine.evans@umontana.edu](mailto:justine.evans@umontana.edu)
