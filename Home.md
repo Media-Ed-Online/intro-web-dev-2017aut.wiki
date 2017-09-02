@@ -5,7 +5,7 @@ This is the main page for the course Wiki. This resource will be used to give de
 ## Completing Homework
 
 ### Guidelines
-- Do your assignment, as described in the { TODO: }'s throughout the course material.
+- Do your assignment, as described in the **{ TODO: }**'s throughout the course material.
 - Post documentation in the form of a technical report. Ideally something visual, some written thoughts, and code. If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!). This should be considered as a technical report. As such, these reports should be well formed, written with proper grammar/style, and edited. You will be marked down for poor writing.
 
 ### Submissions
