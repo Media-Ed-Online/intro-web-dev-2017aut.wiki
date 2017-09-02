@@ -6,11 +6,11 @@ This first part of ["Project 1"](https://github.com/Media-Ed-Online/intro-web-de
 Respond to the open issue.
 
 To do this, select the "Issues" tab from above.
-![Arrow Image to "Issues" Tab](img/git-issues.jpg)
+![Arrow Image to "Issues" Tab](https://github.com/Media-Ed-Online/intro-web-dev/blob/gh-pages/img/git-issues.jpg)
 
-Please discuss your;
-- experiences with the work this week
-- what you think you will get out of this semester
+In your comment, please include: 
+- Your experiences with the work this week.
+- What you think you will get out of this semester.
 
-Please also relate your responses to the to others. You can respond to peoples comments with @username.
+Please also relate your responses to others. You can respond to peoples comments with @username.
 
