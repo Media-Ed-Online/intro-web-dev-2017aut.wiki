@@ -8,9 +8,7 @@ Respond to the open issue.
 To do this, select the "Issues" tab from above.
 ![Arrow Image to "Issues" Tab](https://github.com/Media-Ed-Online/intro-web-dev/blob/gh-pages/img/git-issues.jpg)
 
-In your comment, please include: 
-- Your experiences with the work this week.
-- What you think you will get out of this semester.
+In your comment, please include an element of the Internet, web design, and/or web development you found interesting from the website materials. Did you learn anything new?
 
 Please also relate your responses to others. You can respond to peoples comments with @username.
 
