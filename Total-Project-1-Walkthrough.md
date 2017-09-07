@@ -22,7 +22,7 @@ To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/pro
 
 ---
 
-## GitHub-02 Part 1 (First README.md)
+## GitHub-02 Part 1 of 3 (First README.md)
 To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/projects/7) to see what you need for this assignment. You're going to complete Project 1, _My First Web Page!_, which includes 2 parts: a `README.md` and `index.html.` I have broken this down into two parts. Here's a step-by-step:
 
 **START** Read through the Topic-02 Column, which includes the GitHub-02 Assignment:
@@ -42,7 +42,7 @@ To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/pro
 
 ---
 
-## GitHub-02 Part 2 (First index.html)
+## GitHub-02 Part 2 of 3 (First index.html)
 To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/projects/7) to see what you need for this assignment. This is for your first `index.html`, which is your _First Web Page!_ Here's a step-by-step:
 
 **START** Read through the Topic-02 Column, which includes the GitHub-02 Assignment:
@@ -58,9 +58,20 @@ To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/pro
 
 `[P1 Repo](https://github.com/user/repo-name/...), [Live Site](https://user.github.io/repo-name/...)`
 
-Here's mine: `[P1 Repo](https://github.com/JustineEvansUM/web-dev-hw/tree/master/project-1), [Live Site](https://justineevansum.github.io/web-dev-hw/project-1/)` => `[P1 Repo](https://github.com/JustineEvansUM/web-dev-hw/tree/master/project-1), [Live Site](https://justineevansum.github.io/web-dev-hw/project-1/)
+Here's mine: `[P1 Repo](https://github.com/JustineEvansUM/web-dev-hw/tree/master/project-1), [Live Site](https://justineevansum.github.io/web-dev-hw/project-1/)` => [P1 Repo](https://github.com/JustineEvansUM/web-dev-hw/tree/master/project-1), [Live Site](https://justineevansum.github.io/web-dev-hw/project-1/)
 
 
 **PT. 2 END** You have a fully live site. Have another slice.
+
 ---
 
+## GitHub-02 Part 3 of 3 (Peer Review)
+This completes Project 1. Now it's time for its Peer Review:
+
+![Image of Assignment List](https://raw.githubusercontent.com/Media-Ed-Online/intro-web-dev/gh-pages/img/git-links-2-2.jpg)
+
+1. Login to [Moodle](https://moodle.umt.edu/course/view.php?id=17716).
+2. Scroll down till you hit [(P1) Peer Review: My First Web Page!](https://moodle.umt.edu/mod/workshop/view.php?id=923040) and click on it.
+3. Submit both links (one to your repo, one to your live site).
+
+**END** You're done with GitHub-02 and Project 1! Eat the whole damn pizza.
