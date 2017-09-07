@@ -6,6 +6,8 @@ If you confused about the layout of the site, or all of the resources you need t
 
 ![Image of Git Projects](https://raw.githubusercontent.com/Media-Ed-Online/intro-web-dev/gh-pages/img/git-projects.jpg)
 
+_Please Note: I am no longer using the Wiki. All of your assignment requirements are now on Moodle. One less link to keep track of!_
+
 ## GitHub-01 (Commenting on the Issues board)
 To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/projects/7) to see what you need for this assignment. Here's a step-by-step:
 
