@@ -31,7 +31,7 @@ To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/pro
 
 ![Image of Assignment Links](https://raw.githubusercontent.com/Media-Ed-Online/intro-web-dev/gh-pages/img/git-links-2.jpg)
 
-1. Click over to the [website materials](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/overview/) and read all the things.
+1. Click over to the [website materials](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/overview/) and read "Overview" through "Readme.md."
 2. Click on the Moodle [Assignment Requirements](https://moodle.umt.edu/mod/assign/view.php?id=875670) to see what's expected of you for the **README** portion. **NOTE: You will not submit this homework Moodle, just use it for grades.**
 3. Complete your first README by following the guidelines page "[Readme.md](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/read-me/)" A good README should have:
 - A summary of your work.
@@ -51,7 +51,7 @@ To begin, visit [Project 1](https://github.com/Media-Ed-Online/intro-web-dev/pro
 
 ![Image of Assignment Links](https://raw.githubusercontent.com/Media-Ed-Online/intro-web-dev/gh-pages/img/git-links-2.jpg)
 
-1. Click over to the [website materials](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/overview/) and read all the things.
+1. Click over to the [website materials](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/overview/) and read "GitHub.com" through "To Wrap-Up."
 2. Click on the Moodle [Assignment Requirements](https://moodle.umt.edu/mod/assign/view.php?id=875670) to see what's expected of you for the **MY FIRST WEB PAGE!** portion. **NOTE: You will not submit this homework Moodle, just use it for grades.**
 3. Complete your first index.html by following the guidelines page "[Your First Web Page!](https://media-ed-online.github.io/intro-web-dev/modules/topic-02/first-page/)" 
 4. Use my example if it helps (just copy and paste the code and make it work for you...I won't tell a soul): [Project 1 Code](https://github.com/JustineEvansUM/web-dev-hw/blob/master/project-1/index.html) and [_My First Web Page!_ Live Site](https://justineevansum.github.io/web-dev-hw/project-1/)
